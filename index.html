@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<body>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -96,7 +97,6 @@ body{
 <div class="logo">
     <img src="assets/images/1.jpg" alt="Alpha Cart Logo">
 </div>
-
 <!-- Welcome Box -->
 <div class="card1">
     <h1>Welcome to ALPHA WEAR</h1>
@@ -122,106 +122,139 @@ body{
     </a>
 </div>
 <style>
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media screen and (max-width:768px){
+
+body{
+    overflow-x:hidden;
+}
+
+/* Navigation */
 
 nav{
-    display:flex;
-    justify-content:center;
-    gap:40px;
-    padding:20px;
-    background:#1a1a1a;
+    flex-wrap:wrap;
+    gap:15px;
+    padding:15px;
 }
 
 nav a{
-    color:white;
-    text-decoration:none;
+    font-size:16px;
+}
+
+/* Logo */
+
+.logo{
+    position:relative;
+    left:0;
+    top:0;
+    transform:none;
+    display:flex;
+    justify-content:center;
+    margin:30px 0;
+}
+
+.logo img{
+    width:220px;
+    max-width:90%;
+    height:auto;
+}
+
+/* Welcome Box */
+
+.card1{
+    position:relative;
+    left:0;
+    top:0;
+    width:90%;
+    margin:20px auto;
+    padding:25px;
+}
+
+.card1 h1{
+    font-size:30px;
+}
+
+.card1 p{
+    font-size:16px;
+}
+
+.card1 a{
     font-size:18px;
 }
 
-nav a:hover{
-    color:gold;
+/* Instagram Box */
+
+.card2{
+    position:relative;
+    right:0;
+    top:0;
+    width:90%;
+    margin:20px auto;
+    padding:25px;
+}
+
+.card2 h1{
+    font-size:30px;
+}
+
+.card2 p{
+    font-size:16px;
+}
+
+.card2 a{
+    font-size:18px;
 }
 
 /* Hero */
 
 .hero{
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
+    min-height:auto;
+    display:block;
+    padding:20px;
 }
 
 /* Products */
 
 .products{
     display:flex;
-    justify-content:center;
-    gap:30px;
-    flex-wrap:wrap;
-    padding:80px 20px;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+    padding:40px 20px;
 }
 
 .card{
-    width:250px;
-    background:#222;
-    padding:20px;
-    border-radius:12px;
-    text-align:center;
+    width:95%;
+    max-width:350px;
 }
 
 .card img{
     width:100%;
-    border-radius:10px;
-}
-
-.card h3{
-    margin:15px 0;
-}
-
-.card p{
-    color:gold;
-    font-size:20px;
-}
-
-.card button{
-    margin-top:15px;
-    width:100%;
-    padding:10px;
-    background:gold;
-    border:none;
-    border-radius:5px;
-    cursor:pointer;
+    height:auto;
 }
 
 /* Footer */
 
 footer{
-    background:#000;
-    text-align:center;
-    padding:60px 20px;
-    margin-top:80px;
-    border-top:2px solid gold;
+    padding:40px 20px;
 }
 
 footer h1{
-    font-size:45px;
-    color:white;
-    margin-bottom:15px;
+    font-size:28px;
 }
 
 footer p{
-    color:#ccc;
-    font-size:18px;
-    margin-bottom:20px;
+    font-size:16px;
 }
 
-footer small{
-    color:#888;
 }
+
+
 
 </style>
-</head>
 
-<body>
+
 
 <nav>
     <a href="#">Home</a>
@@ -239,7 +272,7 @@ footer small{
 <section class="products">
 
 <div class="card">
-<img src="https://www.instagram.com/p/DbJwROqEz7C/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+<img src="assets/images/2.jpg" alt="Product 1">
 <h3>Men's Comfortable Daily Wear Watch</h3>
 <p>2500</p>
 <button>Alpha Wear</button>
@@ -250,7 +283,7 @@ footer small{
 </div>
 
 <div class="card">
-<img src="https://www.instagram.com/p/DbJxRVdE8Gk/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+<img src="assets/images/2.jpg" alt="Product 1">
 <h3>Men's Comfortable Daily Wear Watch</h3>
 <p>$3000</p>
 <button>Alpha Wear</button>
@@ -261,7 +294,7 @@ footer small{
 </div>
 
 <div class="card">
-<img src="https://www.instagram.com/p/DbLYbbnjBKy/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+<img src="assets/images/2.jpg" alt="Product 1">
 <h3>Men's Comfortable Daily Wear Watch</h3>
 <p>5000</p>
 <button>Alpah Wear</button>
